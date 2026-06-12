@@ -1,0 +1,10 @@
+Fs =  30k
+
+Faz = 170  //Faz açýþý derece cinsinden
+
+Cq =360p  // Kaçak Kondansatör
+
+Tdead = 120n
+
+Fr =55
+
